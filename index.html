@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MyTube</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <div class="brand"><span class="dot"></span><span>MyTube</span></div>
+      <div class="chip" id="whoami">Guest</div>
+    </div>
+
+    <div class="hero">
+      <div class="card">
+        <h1 class="h-title">Search YouTube.<br/>Build playlists fast.</h1>
+        <p class="h-sub">Clean UI, local accounts, playlists, and YouTube API search.</p>
+
+        <div class="actions">
+          <a class="btn" href="register.html">Create account</a>
+          <a class="btn ghost" href="login.html">Sign in</a>
+          <a class="btn ghost" href="search.html">Open search</a>
+        </div>
+
+        <div class="divider"></div>
+        <div class="msg">Tip: Run with Live Server (modules need it).</div>
+      </div>
+
+      <div class="card">
+        <h2 style="margin:0 0 10px;">What’s inside</h2>
+        <div class="msg">
+          • LocalStorage users (key: 2-users)<br/>
+          • SessionStorage currentUser<br/>
+          • YouTube API search + Add to playlist modal
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module">
+    import { getCurrentUser } from "./js/storage.js";
+    const u = getCurrentUser();
+    document.getElementById("whoami").textContent = u ? `Hi, ${u.username}` : "Guest";
+  </script>
+</body>
+</html>
+

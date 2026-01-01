@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MyTube | Playlists</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <div class="brand"><span class="dot"></span><span>MyTube</span></div>
+      <div style="display:flex; gap:10px; align-items:center;">
+        <div class="chip" id="whoami">Guest</div>
+        <button class="chip" id="logoutBtn" type="button" style="cursor:pointer;">Logout</button>
+      </div>
+    </div>
+
+    <div class="hero" style="grid-template-columns: 1fr;">
+      <div class="card">
+        <h1 class="h-title" style="font-size:34px;">My Playlists</h1>
+        <div class="actions">
+          <a class="btn ghost" href="search.html">Back to search</a>
+        </div>
+
+        <div class="divider"></div>
+        <div id="content" class="msg">Coming next…</div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/playlists.js"></script>
+</body>
+</html>

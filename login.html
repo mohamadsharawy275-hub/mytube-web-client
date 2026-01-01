@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MyTube | Login</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <div class="brand"><span class="dot"></span><span>MyTube</span></div>
+      <a class="chip" href="index.html">Back</a>
+    </div>
+
+    <div class="hero">
+      <div class="card">
+        <h1 class="h-title" style="font-size:34px;">Welcome back</h1>
+        <p class="h-sub">We store your session as <b>currentUser</b>.</p>
+
+        <form class="form" id="loginForm" novalidate>
+          <div class="field">
+            <label>Username</label>
+            <input id="username" placeholder="Your username" autofocus />
+          </div>
+
+          <div class="field">
+            <label>Password</label>
+            <input id="password" type="password" placeholder="Your password" autocomplete="current-password"/>
+          </div>
+
+          <div class="actions">
+            <button class="btn" type="submit">Sign In</button>
+            <a class="btn ghost" href="register.html">Create account</a>
+          </div>
+
+          <div id="msg" class="msg">Ready.</div>
+        </form>
+      </div>
+
+      <div class="card">
+        <h2 style="margin:0 0 10px;">After login</h2>
+        <div class="msg">Redirect → Search page (YouTube API).</div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/login.js"></script>
+</body>
+</html>

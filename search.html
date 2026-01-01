@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MyTube | Search</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <div class="brand"><span class="dot"></span><span>MyTube</span></div>
+      <div style="display:flex; gap:10px; align-items:center;">
+        <div class="chip" id="whoami">Guest</div>
+        <button class="chip" id="logoutBtn" type="button" style="cursor:pointer;">Logout</button>
+      </div>
+    </div>
+
+    <div class="hero" style="grid-template-columns:1fr;">
+      <div class="card">
+        <h1 class="h-title" style="font-size:34px;">Search</h1>
+        <p class="h-sub">Search YouTube and add videos to playlists.</p>
+
+        <form class="form" id="searchForm" novalidate>
+          <div class="field">
+            <label>Search query</label>
+            <input id="q" placeholder="Search YouTube..." />
+          </div>
+
+          <div class="actions">
+            <button class="btn" type="submit">Search</button>
+            <a class="btn ghost" href="playlists.html">My Playlists</a>
+          </div>
+
+          <div id="msg" class="msg">Ready.</div>
+        </form>
+
+        <div class="divider"></div>
+        <div id="results"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal -->
+  <div id="modalOverlay" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,.55);">
+    <div class="card" style="max-width:520px; margin:8vh auto; padding:18px;">
+      <h2 style="margin:0 0 8px;">Add to playlist</h2>
+      <p class="small" id="modalTitle" style="margin-top:0;"></p>
+
+      <div class="form" style="margin-top:10px;">
+        <div class="field">
+          <label>Choose playlist</label>
+          <select id="plSelect"></select>
+        </div>
+
+        <div class="field">
+          <label>Or create new playlist</label>
+          <input id="newPlName" placeholder="New playlist name..." />
+        </div>
+
+        <div class="actions">
+          <button class="btn" id="confirmAdd" type="button">Add</button>
+          <button class="btn ghost" id="closeModal" type="button">Cancel</button>
+        </div>
+
+        <div id="modalMsg" class="msg">Choose or create a playlist.</div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/search.js"></script>
+</body>
+</html>
